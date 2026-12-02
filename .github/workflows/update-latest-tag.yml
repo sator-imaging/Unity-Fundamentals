@@ -17,6 +17,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ### credentials required ### persist-credentials: false
           fetch-depth: 0  # Required to update tag
 
       - name: Set up git
